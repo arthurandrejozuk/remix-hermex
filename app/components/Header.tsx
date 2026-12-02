@@ -1,5 +1,4 @@
 import { Link, Form } from 'react-router';
-import logo from '../assets/logo-light.png';
 import { MdSearch, MdCategory } from 'react-icons/md';
 
 export function Header() {
@@ -10,7 +9,7 @@ export function Header() {
         <div className="flex flex-col md:flex-row items-center gap-3 md:gap-4 lg:gap-8">
           {/* Logo */}
           <Link to="/" className="shrink-0">
-            <img src={logo} alt="Hermex" className="h-6 lg:h-8 cursor-pointer hover:opacity-80 transition-opacity" />
+            <img src='/logo-light.png' alt="Hermex" className="h-6 lg:h-8 cursor-pointer hover:opacity-80 transition-opacity" />
           </Link>
 
           {/* Search Bar */}
